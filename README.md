@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ahmed 👋
 
-<!--
-**ahmed1911/ahmed1911** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student of Business Informatics (HWR Berlin)  
+💻 Working on smart IoT, automation, and AI-driven software.  
+🌱 Currently building: [MensaMate](https://github.com/ahmed1911/MensaMate) – Python bot for HWR Mensa  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Tech Stack
+- **Frontend:** Svelte, Next.js, TailwindCSS  
+- **Backend:** Supabase, Neoan.io (PHP), Python (Automation & Scripts)  
+- **DevOps / Tools:** Home Assistant, Raspberry Pi, GitHub Actions, Docker  
+
+---
+
+### 🚀 Featured Projects
+| Project | Description | Tech |
+|----------|--------------|------|
+| [MensaMate](https://github.com/ahmed1911/MensaMate) | Automated email bot for HWR Berlin Mensa | Python |
+
+---
+
+💬 *"Automate what’s repetitive. Design what’s functional. Build what’s fun."*
